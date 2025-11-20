@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendez-vous Médical</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+    <div id="app">
+        <div id="auth-container"></div>
+        <div id="main-container" style="display: none;">
+            <nav class="navbar">
+                <div class="nav-content">
+                    <h1>🏥 Rendez-vous Médical</h1>
+                    <div class="nav-actions">
+                        <span id="user-name"></span>
+                        <button id="logout-btn" class="btn btn-secondary">Déconnexion</button>
+                    </div>
+                </div>
+            </nav>
+            <div class="container">
+                <div id="profile-section"></div>
+                <div id="appointments-section"></div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/app.js"></script>
+</body>
+</html>
